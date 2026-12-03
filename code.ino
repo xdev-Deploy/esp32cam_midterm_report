@@ -24,17 +24,17 @@
 #include <algorithm>
 
 // ================= 1. 사용자 설정 (실행 시 본인 정보 확인, 제출 시 삭제) =================
-#define WIFI_SSID           "IoT_B24G"
-#define WIFI_PASSWORD       "indukit00"
+#define WIFI_SSID           ""
+#define WIFI_PASSWORD       ""
 
-#define BOT_TOKEN           "8913389482:AAFjkRYmmeKyt7ESp0C5JZ_NMZFK-6fDs3g"
-#define CHAT_ID             "7970903052"
+#define BOT_TOKEN           ""
+#define CHAT_ID             ""
 
-#define API_KEY             "AIzaSyDnLiRVIykFKdmE5F1iQZ_c-TE2VCeDW98"
-#define USER_EMAIL          "share7162@naver.com"
-#define USER_PASSWORD       "asdf1234"
-#define STORAGE_BUCKET_ID   "esp32cam-class-2026.firebasestorage.app"
-#define STUDENT_UID         "qb9z3Y3NrtfpQgAoIdR83ZAx6CW2"
+#define API_KEY             ""
+#define USER_EMAIL          ""
+#define USER_PASSWORD       ""
+#define STORAGE_BUCKET_ID   ""
+#define STUDENT_UID         ""
 
 // ================= 2. 핀 및 동작 파라미터 정의 =================
 #define FLASH_PIN           4
